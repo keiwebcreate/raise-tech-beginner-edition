@@ -688,7 +688,7 @@ Vitest で、ロジックのある部分だけを自動テストする。
 | React（react-dom も同じ） | 19.3.1 | |
 | React Router | 8.5.1 | |
 | TypeScript | 7.0.2 | |
-| Vite | 8.3.5 | ひな形は create-vite 9.3.3（`react-ts`） |
+| Vite | 8.4.4 | ひな形は create-vite 9.3.3（`react-ts`） |
 | Vitest | 5.0.5 | |
 | oxlint | 1.90.0 | |
 | Prettier | 3.9.10 | |
