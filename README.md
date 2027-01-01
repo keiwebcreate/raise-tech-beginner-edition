@@ -111,7 +111,7 @@ AWS には 2026-11-04 に公開して動きを確かめ、そのあと費用を�
 
 | 分類 | 技術 |
 |---|---|
-| 画面 | React 19.3・TypeScript 7.0・Vite 8.3・React Router 8.5・@hello-pangea/dnd 18.0（ドラッグ＆ドロップ）・CSS Modules |
+| 画面 | React 19.3・TypeScript 7.0・Vite 8.4・React Router 8.5・@hello-pangea/dnd 18.0（ドラッグ＆ドロップ）・CSS Modules |
 | サーバー | Java 25・Spring Boot 4.1（Spring Web MVC・Spring Data JPA・Spring Security・Spring Session JDBC）・Gradle 9.8 |
 | DB | PostgreSQL 18・Flyway 12.4（テーブルの作成と変更の管理） |
 | 開発環境 | Docker（PostgreSQL）・Node.js 26 |
